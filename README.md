@@ -1,4 +1,4 @@
-# TMSA – Trent Muslim Students Association (Demo Website) — entire project I've worked on
+# TMSA Trent Muslim Students Association (Demo Website) the entire project I've worked on
 
 This project’s pages, files, and uploads as this browser tab had them at export.
 Anything left out is listed below by me but you can seek clarification by emailing me at kamilmbaig@gmail.com
